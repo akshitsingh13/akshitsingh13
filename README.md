@@ -14,3 +14,15 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+👨‍🎓 I am Akshit Singh. Currently pursuing B.Tech CSE student from Pune,India.
+
+🎯 Progressing towards becoming a full stack developer.
+
+🌱 I’m currently learning JavaScript
+
+📫 How to reach me: 
+Linkedin : https://www.linkedin.com/in/akshitsingh13/
+
+⚡ Fun fact: I like trying out new things everyday let it be from sketching to video editing.
+
