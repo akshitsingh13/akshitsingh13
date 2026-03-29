@@ -17,6 +17,14 @@ Here are some ideas to get you started:
 
 👨‍🎓 I am Akshit Singh. Currently pursuing B.Tech CSE student from Pune,India.
 
+🧰 Current Tech Stack :
+
+HTML
+
+CSS
+
+JavaScript
+
 🎯 Progressing towards becoming a full stack developer.
 
 🌱 I’m currently learning JavaScript
