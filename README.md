@@ -25,6 +25,8 @@ CSS
 
 JavaScript
 
+React
+
 🎯 Progressing towards becoming a full stack developer.
 
 🌱 I’m currently learning JavaScript
