@@ -25,6 +25,8 @@ CSS
 
 JavaScript
 
+Three JS
+
 React
 
 🎯 Progressing towards becoming a full stack developer.
