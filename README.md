@@ -18,7 +18,7 @@ I work across frontend and backend development, with a growing focus on AI-power
 
 **Languages**
 
-HTML · CSS · JavaScript · C · C++ · TypeScript · Python
+TypeScript · Python · SQL · HTML · CSS · JavaScript · C · C++ 
 
 **Frontend Development**
 
