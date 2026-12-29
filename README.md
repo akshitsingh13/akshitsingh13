@@ -1,15 +1,16 @@
 # Hey, I'm Akshit Singh 👋
 
-### Software Developer | AI Enthusiast | B.Tech CSE Student
+### Software Developer | Full-Stack & AI Development
 
-I'm a software developer passionate about building useful products, exploring AI-powered applications, and solving problems through technology.
+I'm a **B.Tech Computer Science Engineering student at Ajeenkya DY Patil University, Pune, India**, passionate about software engineering and building technology-driven products.
 
-I enjoy working across the development stack, from crafting intuitive user interfaces to building backend systems and integrating AI into real-world applications.
+I work across frontend and backend development, with a growing focus on AI-powered applications and intelligent software solutions.
 
-- 🔭 Currently building and experimenting with software projects.
-- 🌱 Exploring AI/ML, backend engineering, and DevOps.
-- 💡 Interested in AI-powered products, developer tools, and creative applications.
-- 🎨 I also enjoy UI/UX design and experimenting with interactive experiences.
+- 🎓 Currently pursuing B.Tech in Computer Science Engineering.
+- 💻 Building full-stack applications and exploring real-world software products.
+- 🤖 Interested in AI/ML, AI integrations, and intelligent applications.
+- ⚙️ Exploring backend architecture, system design, and deployment.
+- 🎨 Passionate about UI/UX design and creating intuitive user experiences.
 
 ---
 
