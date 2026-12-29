@@ -2,7 +2,7 @@
 
 ### Software Developer | Full-Stack & AI Development
 
-I'm a **B.Tech Computer Science Engineering student at Ajeenkya DY Patil University, Pune, India**, passionate about software engineering and building technology-driven products.
+I'm a **B.Tech Computer Science Engineering student from Pune, India**, passionate about software engineering and building technology-driven products.
 
 I work across frontend and backend development, with a growing focus on AI-powered applications and intelligent software solutions.
 
