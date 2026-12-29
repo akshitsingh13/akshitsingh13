@@ -75,4 +75,5 @@ Cofare aims to make shared mobility more accessible through ride discovery, jour
 ## 🤝 Let's Connect
 
 - **LinkedIn:** [Akshit Singh](https://www.linkedin.com/in/akshitsingh13/)
+- **X:** [@akshitsinghio](https://x.com/akshitsinghio)
 - **GitHub:** [@akshitsingh13](https://github.com/akshitsingh13)
